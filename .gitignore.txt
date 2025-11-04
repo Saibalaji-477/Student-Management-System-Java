@@ -1,0 +1,15 @@
+# Ignore Eclipse project settings
+.metadata/
+.classpath
+.project
+.settings/
+
+# Ignore compiled Java files
+bin/
+*.class
+
+# Ignore temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
